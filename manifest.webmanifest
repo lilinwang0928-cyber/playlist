@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "從童年唱到明天",
+  "short_name": "唱到明天",
+  "description": "中英交錯十首歌，十分鐘的跨年串燒：歌詞、計時、轉場口白與舞台模式。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffcfd6",
+  "theme_color": "#ffcfd6",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
